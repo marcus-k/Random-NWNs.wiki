@@ -1,3 +1,5 @@
+The graph, node, and edges attributes are listed below.
+
 # Graph
 - wire_length
 - width
@@ -11,5 +13,11 @@
 - type
 
 # Nodes
+- electrode
+- loc (MNR only)
 
-# Junctions
+# Edges
+- conductance
+- is_shorted
+- capacitance
+
