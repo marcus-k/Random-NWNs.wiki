@@ -4,7 +4,7 @@
 - size
 - wire_density 
 - wire_num
-- junction_resistance 
+- junction_conductance
 - junction_capacitance
 - electrode_list 
 - lines
