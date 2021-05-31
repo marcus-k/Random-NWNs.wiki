@@ -17,7 +17,7 @@ The graph, node, and edges attributes are listed below.
 - loc (MNR only)
 
 # Edges
-- conductance
+- `conductance`
 - is_shorted
 - capacitance
 - type
