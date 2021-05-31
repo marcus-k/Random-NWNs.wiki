@@ -20,4 +20,5 @@ The graph, node, and edges attributes are listed below.
 - conductance
 - is_shorted
 - capacitance
+- type
 
