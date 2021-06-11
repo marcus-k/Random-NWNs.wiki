@@ -34,6 +34,10 @@ The NetworkX graph, node, and edge attributes are listed below.
 
 `loc`: (MNR only) Location of the junction as a Shapely Point.
 
+In the MNR model, electrodes are *not* split up into multiple nodes. Thus, there can be
+junction resistances when a nanowire is connected to an electrode, but there is no inner-wire
+resistance for electrodes.
+
 # Edges
 `conductance`: Maximum conductance of the nanowire junction.
 
