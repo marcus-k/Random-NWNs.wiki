@@ -8,11 +8,11 @@ The scale of the nanowire network will be dependent on these values.
 
 ## Base Units
 Here, the base units are listed.
-- `v0` = 1V. Voltage.
-- `Ron`= 10. Junction resistance in the ON state.
-- `l0` = 7&#956;m. Wire length.
-- `D0` = 50
-- `D` = 10
-- `rho0` = 22.6
-- `u0` = 0.01
-- `Roff_Ron` = 160
+- `v0` = 1 V. Voltage.
+- `Ron`= 10 &#937;. Junction resistance in the ON state.
+- `l0` = 7 &#956;m. Wire length.
+- `D0` = 50 nm. Wire diameter
+- `D` = 10 nm. Junction length (2x Wire coating thickness)
+- `rho0` = 22.6 n&#937;m. Wire resistivity
+- `u0` = 0.01 &#956;m&#178; s&#8315;&#185; V&#8315;&#185;. Ion mobility
+- `Roff_Ron` = 160. Off-On junction resistance ratio
