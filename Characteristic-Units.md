@@ -1,5 +1,5 @@
 # Characteristic Units
-The nanowire network functions by default use the units described in `units.py`. They are also listed here. These units are used to make the calculations more stable. One can change the the base unit values by using:
+The nanowire network functions, by default, use the units described in `units.py`. They are also listed here. These units are used to make the calculations more stable. One can change the the base unit values by using:
 ```py
 NWN = create_NWN()
 set_characteristic_units(NWN, v0=5)
