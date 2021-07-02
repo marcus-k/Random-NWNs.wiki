@@ -14,5 +14,5 @@ Here, the base units are listed.
 - `D0` = 50 nm. Wire diameter
 - `D` = 10 nm. Junction length (2x Wire coating thickness)
 - `rho0` = 22.6 n&#937;m. Wire resistivity
-- `u0` = 0.01 &#956;m&#178; s&#8315;&#185; V&#8315;&#185;. Ion mobility
+- `mu0` = 0.01 &#956;m&#178; s&#8315;&#185; V&#8315;&#185;. Ion mobility
 - `Roff_Ron` = 160. Off-On junction resistance ratio
