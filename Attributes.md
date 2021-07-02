@@ -1,27 +1,27 @@
-The NetworkX graph, node, and edge attributes are listed below.
+Nanowire network objects are represented internally as standard NetworkX graphs. All the attributes are listed below.
 
 # Graph
-`wire_length`: Length of each nanowire. (&#956;m)
+The graph attributes, descriptions, and units are listed. See [[Characteristic Units]] for details on the units.
 
-`length`: x-length of the nanowire network. (&#956;m)
+`wire_length`: Length of each nanowire. (l&#8320;)
 
-`width`: y-length of the nanowire network. (&#956;m)
+`length`: x-length of the nanowire network. (l&#8320;)
 
-`size`: Size of the network, `length * width`. (&#956;m&#178;)
+`width`: y-length of the nanowire network. (l&#8320;)
 
-`wire_density`: Wire density of the network. (&#956;m&#8315;&#178;)
+`size`: Size of the network, `length * width`. (l&#8320;&#178;)
+
+`wire_density`: Wire density of the network. (l&#8320;&#8315;&#178;)
 
 `wire_num`: Number of wires in the network.
 
-`junction_conductance`: Conductance of the junctions. (S)
+`junction_conductance`: Conductance of the junctions. (R&#x2092;&#8345;&#8315;&#185;)
 
-`junction_capacitance`: Capacitance of the junctions. (&#956;F)
+`junction_capacitance`: Capacitance of the junctions. (&#956;F) (Unused)
 
-`wire_diameter`: Diameter of each nanowire. (nm&#178;)
+`wire_diameter`: Diameter of each nanowire. (D&#8320;)
 
-`wire_resistivity`: Resistivity of each nanowire. (n&#937;m)
-
-`break_voltage`: Voltage at which the junction capacitance is overloaded and starts to act like a resistor. (V)
+`wire_resistivity`: Resistivity of each nanowire. (&#961;&#8320;)
 
 `electrode_list`: List of electrode nodes.
 
