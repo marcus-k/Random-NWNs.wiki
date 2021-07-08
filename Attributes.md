@@ -29,6 +29,12 @@ The graph attributes, descriptions, and units are listed. See [[Characteristic U
 
 `type`: Type of nanowire network representation. (JDA or MNR)
 
+`loc`: Dictionary with nodes as keys and Shapely Points as values. Maps nodes to their location.
+
+`junction_density`: Junction density of the network. (l&#8320;&#8315;&#178;)
+
+`node_indices`: Dictionary with nodes as keys and indices as values. Maps nodes to a unique index.
+
 # Nodes
 `electrode`: Whether or not this node is an electrode.
 
