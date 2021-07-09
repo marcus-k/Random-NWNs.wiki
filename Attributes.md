@@ -1,4 +1,4 @@
-Nanowire network objects are represented internally as standard NetworkX graphs. All the attributes are listed below.
+Nanowire network objects are represented internally as standard NetworkX graphs. All the attributes are listed below. The nanowire network nodes are tuples of integers. In the JDA, these are one-tuples. In the MNR, they can either be two-tuples in the general case, or one-tuples in the case of electrodes or wires with only one junction.
 
 # Graph
 The graph attributes, descriptions, and units are listed. See [[Characteristic Units]] for details on the units.
@@ -29,7 +29,7 @@ The graph attributes, descriptions, and units are listed. See [[Characteristic U
 
 `type`: Type of nanowire network representation. (JDA or MNR)
 
-`loc`: Dictionary with nodes as keys and Shapely Points as values. Maps nodes to their location.
+`loc`: (JDA only) Dictionary with a two-tuple of node indices as keys and Shapely Points as values. Maps junctions to their location.
 
 `junction_density`: Junction density of the network. (l&#8320;&#8315;&#178;)
 
