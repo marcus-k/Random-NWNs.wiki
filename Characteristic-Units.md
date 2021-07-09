@@ -7,7 +7,7 @@ NWN = create_NWN(units=new_units)
 The scale of the nanowire network can be adjusted by altering the base units.
 
 ## Base Units
-Here, the base units are listed.
+Here, the base units and their default values are listed.
 - `v0` = 1 V. Voltage.
 - `Ron`= 10 &#937;. Junction resistance in the ON state.
 - `l0` = 7 &#956;m. Wire length.
