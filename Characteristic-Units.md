@@ -4,7 +4,7 @@ The nanowire network functions, by default, use the units described in `units.py
 new_units = {"v0": 5.0}
 NWN = create_NWN(units=new_units)
 ```
-The scale of the nanowire network can be adjusted by altering the base units.
+The scale of the nanowire network can be adjusted by altering the base units. (Only the values can be adjusted, not the actual units.)
 
 ## Base Units
 Here, the base units and their default values are listed.
