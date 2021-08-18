@@ -1,4 +1,3 @@
-# Characteristic Units
 The nanowire network functions, by default, use the units described in `units.py`. They are also listed here. These units are used to make the calculations more stable. Only the base units can be changed, not the derived units. For example, one can change the base unit of voltage for a nanowire network using:
 ```py
 new_units = {"v0": 5.0}
