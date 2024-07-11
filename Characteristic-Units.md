@@ -19,4 +19,4 @@ Here, the base units and their default values are listed.
 ## Derived units
 These units are calculated from the base units.
 - `i0` = `v0/Ron` A. Current.
-- `t0` = `D^2/(mu0*v0)` ms. Time scale.
+- `t0` = `D^2/(mu0*v0)` &#956;s. Time scale.
